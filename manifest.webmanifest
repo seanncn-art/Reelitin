@@ -1,0 +1,14 @@
+{
+  "name": "Big Island Poke Co. — Ops & P&L",
+  "short_name": "Poke Ops",
+  "description": "Operations and profit tracking for Big Island Poke Co.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#04121f",
+  "theme_color": "#061d33",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
